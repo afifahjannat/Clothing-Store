@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ea;
+    color: #333333;
+}
+
+.site-header {
+    text-align: center;
+    padding: 38px 20px;
+    background-color: #0f2a4a;
+    background-image: linear-gradient(135deg, #0f2a4a, #1d4e7c);
+    color: #ffffff;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 38px;
+    letter-spacing: 11px;
+}
+
+.tagline {
+    margin: 8px 0 0;
+    color: #e8d8a8;
+    font-style: italic;
+}
+
+h2 {
+    color: #0f2a4a;
+    text-align: center;
+    margin: 35px 0 25px;
+}
+
+p {
+    color: #555555;
+    text-align: center;
+    font-size: 15px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d8cbb0;
+    margin: 0;
+}
+
+table {
+    background-color: #ffffff;
+    margin: 0 auto 25px;
+    border-collapse: collapse;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #0f2a4a20;
+    overflow: hidden;
+}
+
+td {
+    padding: 12px;
+}
+
+input,
+select {
+    padding: 9px;
+    border: 1px solid #d8cbb0;
+    border-radius: 6px;
+    background-color: #fffdf8;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: #0f2a4a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b8860b;
+    text-decoration: underline;
+}
+
+button {
+    background-color: #0f2a4a;
+    color: #ffffff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #b8860b;
+}
+
+#formMessages {
+    text-align: center;
+}
+
+.user-type-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: center;
+}
+
+.user-type-options input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+.user-type-options label {
+    margin-right: 8px;
+    color: #333333;
+    font-weight: normal;
+}
+
+.register-link-btn {
+    background-color: #b8860b;
+    color: #0f2a4a;
+}
+
+.register-link-btn:hover {
+    background-color: #d4a72c;
+}
+
+.register-note {
+    color: #5c6b7d;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.remember-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #333333;
+}
+
+.remember-row input[type=\"checkbox\"] {
+    width: auto;
+    margin: 0;
+}
+
+.cookie-note {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #5c6b7d;
+}

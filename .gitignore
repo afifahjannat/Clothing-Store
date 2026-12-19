@@ -1,0 +1,8 @@
+# Local uploads (user-uploaded profile pictures)
+/uploads/
+
+# OS / editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
